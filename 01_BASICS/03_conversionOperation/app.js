@@ -26,10 +26,10 @@ let value = 3;
 let negValue = -value;
 // console.log(negValue); 
 
-console.log(2 + 2); // addition
-console.log(2 - 2); // subtraction
-console.log(2 * 2); // multiplication
-console.log(2 ** 2); // exponentiation
-console.log(2 / 3); // division
-console.log(2 % 3); // modulus (remainder)
+// console.log(2 + 2); // addition
+// console.log(2 - 2); // subtraction
+// console.log(2 * 2); // multiplication
+// console.log(2 ** 2); // exponentiation
+// console.log(2 / 3); // division
+// console.log(2 % 3); // modulus (remainder)
 
