@@ -23,6 +23,5 @@ let state;
 // object => key value pair
 
 
-console.log(typeof "Abdul Salam");
-
-console.log(typeof null);
+console.log(typeof undefined); // undefined
+console.log(typeof null); // object
